@@ -34,12 +34,14 @@ Base.metadata.create_all(bind=engine)
 # Enable frontend connection
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "https://ai-career-compass-2-0.vercel.app"
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 
 # Load career dataset
 df = pd.read_csv("Top_207_IT_Job_Roles_Skills_Dataset.csv")
