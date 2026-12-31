@@ -95,7 +95,7 @@ const handleLoadHubResources = async (topic) => {
     ).trim();
 
     const response = await fetch(
-      `http://127.0.0.1:8000/learning-resources?skill=${encodeURIComponent(resourceSkill)}`
+      `https://ai-career-compass-2-0.onrender.com/learning-resources?skill=${encodeURIComponent(resourceSkill)}`
     );
 
     const data = await response.json();
@@ -146,7 +146,7 @@ useEffect(() => {
       setCareerError("");
 
       const response = await fetch(
-        `http://127.0.0.1:8000/careers?q=${encodeURIComponent(careerSearch)}`
+        `https://ai-career-compass-2-0.onrender.com/careers?q=${encodeURIComponent(careerSearch)}`
       );
 
       if (!response.ok) {
@@ -250,7 +250,7 @@ const viewHistoryItem = (item) => {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/recommend",
+        "https://ai-career-compass-2-0.onrender.com/recommend",
         {
           method: "POST",
           headers: {
@@ -305,7 +305,7 @@ const viewHistoryItem = (item) => {
       );
 
       const response = await fetch(
-        "http://127.0.0.1:8000/generate-roadmap",
+        "https://ai-career-compass-2-0.onrender.com/generate-roadmap",
         {
           method: "POST",
           headers: {
@@ -366,7 +366,7 @@ const viewHistoryItem = (item) => {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/skill-gap",
+        "https://ai-career-compass-2-0.onrender.com/skill-gap",
         {
           method: "POST",
           headers: {
@@ -416,7 +416,7 @@ const fetchCareerDetails = async (careerName) => {
     setSelectedCareerDetails(null);
 
     const response = await fetch(
-      `http://127.0.0.1:8000/career/${encodeURIComponent(careerName)}`
+      `https://ai-career-compass-2-0.onrender.com/career/${encodeURIComponent(careerName)}`
     );
 
     if (!response.ok) {
@@ -470,7 +470,7 @@ const body =
       };
 
       const response = await fetch(
-        `http://127.0.0.1:8000${endpoint}`,
+        `https://ai-career-compass-2-0.onrender.com${endpoint}`,
         {
           method: "POST",
           headers: {
@@ -675,7 +675,7 @@ const fetchUserProfile = async () => {
 
   try {
     const response = await fetch(
-      "http://127.0.0.1:8000/profile",
+      "https://ai-career-compass-2-0.onrender.com/profile",
       {
         headers: {
           Authorization: `Bearer ${token}`,
@@ -704,7 +704,7 @@ const handleSaveProfile = async () => {
 
   try {
     const response = await fetch(
-      "http://127.0.0.1:8000/profile",
+      "https://ai-career-compass-2-0.onrender.com/profile",
       {
         method: "PUT",
         headers: {
